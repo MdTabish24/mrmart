@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4511e">
+<title>Checkout | MR MART</title>
+<link rel="icon" href="img/mr-mart-logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+<main id="main">
+<div class="wrap"><h1>Checkout</h1><div class="checkout">
+<form id="checkout" class="panel"><h2>Delivery details</h2><div class="fields"><label>Name<input name="Name" type="text" required autocomplete="name"></label><label>Phone<input name="Phone" type="tel" required autocomplete="tel" pattern="[0-9+ ]{10,15}" title="10 digit mobile number"></label><label class="wide">Address<textarea name="Address" rows="3" required autocomplete="street-address"></textarea></label><label>City<input name="City" type="text" required autocomplete="address-level2"></label><label>Pincode<input name="Pincode" type="text" required inputmode="numeric" pattern="[0-9]{6}" title="6 digit pincode"></label></div>
+<h2>Payment</h2><label class="pay"><input type="radio" name="Payment" value="Cash on Delivery" checked> Cash on Delivery (COD)</label><label class="pay"><input type="radio" name="Payment" value="Bank Transfer"> Bank Transfer</label>
+<p class="err" id="err" role="alert"></p><button class="btn">Send order request</button><p class="fine">This opens your email app with the order filled in. Press send there. The order is confirmed only when the team replies.</p>
+<p id="done" class="done" role="status" tabindex="-1" hidden>Your email draft is ready. If no email app opened, call +91 8139922222 to order.</p></form>
+<aside class="panel"><h2>Order summary</h2><div class="meter"></div><ul class="lines"></ul><p class="total"><span class="nbags"></span><b class="sum"></b></p><p>You save <b class="saved"></b></p><p class="fine">Any shipping charge is confirmed by the team.</p></aside></div></div>
+</main>
+<script src="shop.js"></script>
+</body>
+</html>
